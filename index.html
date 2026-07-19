@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+ *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Poppins",sans-serif;
+    overflow-x:hidden;
+    background:linear-gradient(135deg,#FFF8F0,#F7C8D0,#DCC6E0);
+    color:#5a4450;
+}
+
+/* PAGES */
+.page{
+    display:none;
+    min-height:100vh;
+    width:100%;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px 15px;
+    animation:fade .8s;
+    overflow-y:auto;
+}
+
+.active{
+    display:flex;
+    flex-direction:column;
+    overflow-y:auto;
+}
+
+/* CONTAINER */
+.container{
+    background:rgba(255,255,255,0.75);
+    backdrop-filter:blur(10px);
+    padding:40px;
+    border-radius:25px;
+    max-width:850px;
+    width:100%;
+    margin:20px auto;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* TEXT */
+h1{
+    font-family:"Great Vibes",cursive;
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+p{
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+/* BUTTONS */
+button{
+    margin-top:20px;
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    cursor:pointer;
+    font-size:16px;
+    color:#5a4450;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+/* GALLERY */
+.gallery{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-top:20px;
+}
+
+.photo{
+    background:white;
+    padding:10px;
+    border-radius:15px;
+    min-height:180px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    word-break:break-word;
+}
+
+.photo:nth-child(1){transform:rotate(-3deg);}
+.photo:nth-child(2){transform:rotate(3deg);}
+.photo:nth-child(3){transform:rotate(-2deg);}
+.photo:nth-child(4){transform:rotate(2deg);}
+
+.photo img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+/* GIFT */
+.gift{
+    font-size:120px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.gift:hover{
+    transform:scale(1.1);
+}
+
+/* HEARTS */
+.heart{
+    position:absolute;
+    bottom:-50px;
+    animation:float 10s linear infinite;
+    opacity:.7;
+}
+
+/* FINAL PHOTO */
+.final-photo{
+    margin-top:20px;
+    width:220px;
+    height:220px;
+    background:white;
+    border-radius:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* ANIMATIONS */
+@keyframes float{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(-120vh);
+    }
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width:768px){
+
+    h1{
+        font-size:2.5rem;
+    }
+
+    p{
+        font-size:14px;
+        line-height:1.6;
+    }
+
+    .container{
+        width:95%;
+        padding:20px;
+        margin:15px auto;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+        gap:15px;
+    }
+
+    .photo{
+        min-height:120px;
+        padding:15px;
+    }
+
+    .photo img{
+        height:180px;
+    }
+
+    button{
+        width:100%;
+        padding:12px;
+        font-size:14px;
+    }
+
+    .gift{
+        font-size:80px;
+    }
+
+    .final-photo{
+        width:180px;
+        height:180px;
+    }
+}
+
+/* EXTRA SMALL DEVICES */
+@media (max-width:480px){
+
+    h1{
+        font-size:2rem;
+    }
+
+    p{
+        font-size:13px;
+    }
+
+    .container{
+        padding:15px;
+    }
+
+    .photo{
+        min-height:100px;
+    }
+
+    .gift{
+        font-size:70px;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<section class="page active" id="page1">
+    <div class="container">
+        <h1>Someone Wonderful Was Born Today</h1>
+
+        <p>And somehow...</p>
+
+        <p>he became my favorite part of life.</p>
+
+        <button onclick="nextPage(2)">
+    wanna see reasons I love you. . . . click 
+        </button>
+    </div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page" id="page2">
+    <div class="container">
+        <h1>Our Memories</h1>
+
+       <div class="gallery">
+    <div class="photo">
+        <small>😊❤️✨ YOU MAKE ME SMILE ❤️✨</small>
+    </div>
+
+    <div class="photo">
+        <small>🛡️🤗 YOU PROTECT ME</small>
+    </div>
+
+    <div class="photo">
+        <small>🤍🌸 YOU ARE MY COMFORT</small>
+    </div>
+
+    <div class="photo">
+        <small>🏡💕 YOU ARE MY SAFE PLACE</small>
+    </div>
+
+    <div class="photo">
+        <small>🦸‍♂️❤️ YOU ARE MY PROTECTOR</small>
+    </div>
+
+    <div class="photo">
+        <small>💖💘 YOU ARE MY LOVE</small>
+    </div>
+
+    <div class="photo">
+        <small>👀✨ YOUR EYES</small>
+    </div>
+
+    <div class="photo">
+        <small>😊💫 YOUR SMILE</small>
+    </div>
+
+    <div class="photo">
+        <small>🌟💖 YOUR PERSONALITY</small>
+    </div>
+
+    <div class="photo">
+        <small>🥰🌷 YOUR BEHAVIOUR</small>
+    </div>
+
+    <div class="photo">
+        <small>🤍🌹 YOUR KINDNESS</small>
+    </div>
+
+    <div class="photo">
+        <small>💞🫶 YOUR LOVE FOR ME</small>
+    </div>
+
+    <div class="photo">
+        <small>♾️❤️🥹 IF I STARTED SAYING ALL OF THEM, IT WOULD TAKE MY WHOLE LIFE TO TELL YOU. STILL, IT WOULDN'T END... YOU BETTER LOOK INTO MY EYES 👀💕 AND UNDERSTAND 💖✨</small>
+    </div>
+</div>
+
+           
+        </div>
+
+        <button onclick="nextPage(3)">
+            I Saved The Best For Last click
+        </button>
+    </div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" id="page3">
+    <div class="container">
+        <h1>A Gift For You</h1>
+
+        <p>You've opened every memory.</p>
+        <p>But birthdays deserve gifts.</p>
+
+        <div class="gift" onclick="nextPage(4)">
+            🎁
+        </div>
+
+        <small>Click the gift.</small>
+    </div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page" id="page4">
+    <div class="container">
+        <h1>Dear Love,</h1>
+
+        <p>
+            MR.KUMAR
+        </p>
+
+        <p>
+       You are the happy place of my life. ❤️✨
+The smile of my face. 😊💖
+My protector. 🛡️🤍
+My everything. 🌎💕
+My world. 🌍💞
+
+There is nothing that you don't deserve. 🌹
+I love you. I love you. I love you, and I will love you till the end of my life. ♾️❤️
+
+Happiest birthday to someone who is the sparkle and the brightness of my dark life. ✨🌙
+I am so lucky to have you. 🍀💝
+
+And always yours. 🫶🏻💌
+
+Happy Birthday, my love! 🎂🎉🎈🎁🥰
+ 
+
+        </p>
+
+        <p>
+            
+            <br><br>
+            <b>Happy Birthday, my favorite human. ❤️</b>
+        </p>
+
+        <button onclick="nextPage(5)">
+            One Last Thing...
+        </button>
+    </div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page" id="page5">
+    <div class="container">
+
+        <h1>Happy Birthday ❤️</h1>
+
+        <p>Thank you...❤️✨</p>
+        <p>for every laugh.🥰</p>
+        <p>for endless memory.♾️</p>
+        <p>for existing. 🫶🏻💌</p>
+
+        
+
+    </div>
+</section>
+
+<script>
+function nextPage(page){
+    document.querySelectorAll(".page")
+    .forEach(p=>p.classList.remove("active"));
+
+    document.getElementById("page"+page)
+    .classList.add("active");
+}
+
+// Floating Hearts
+setInterval(()=>{
+
+    let heart=document.createElement("div");
+
+    heart.classList.add("heart");
+    heart.innerHTML="♥";
+
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(15+Math.random()*20)+"px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },100000);
+
+},500);
+</script>
+
+</body>
+</html>
